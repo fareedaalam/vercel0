@@ -1,0 +1,11 @@
+{
+  "/api/dashboard/stats/route": "app/api/dashboard/stats/route.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/dashboard/daily-stats/route": "app/api/dashboard/daily-stats/route.js",
+  "/api/sales/route": "app/api/sales/route.js",
+  "/page": "app/page.js",
+  "/patients/page": "app/patients/page.js",
+  "/medicines/page": "app/medicines/page.js",
+  "/prescriptions/page": "app/prescriptions/page.js",
+  "/reports/page": "app/reports/page.js"
+}
